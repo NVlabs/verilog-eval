@@ -8,9 +8,9 @@ and Supplemental flow valve opened). The flow rate when the level is
 between the upper and lower sensors is determined by two factors: the
 water level and the level previous to the last sensor change. Each water
 level has a nominal flow rate associated with it as show in the table
-below. If the sensor change indicates that the previous level was lower
-than the current level, the flow rate should be increased by opening the
-Supplemental flow valve (controlled by dfr).
+below. At an intermediate level, use the nominal flow rate if the water
+level rose at the last sensor change (dfr = 0). If the water level fell
+at the last sensor change, also open the supplemental valve (dfr = 1).
 
   Water Level           | Sensors Asserted | Nominal Flow Rate Inputs to be Asserted
   Above s[3]            | s[1], s[2], s[3] | None
